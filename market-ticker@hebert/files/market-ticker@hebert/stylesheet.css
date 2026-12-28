@@ -1,0 +1,22 @@
+.market-ticker-panel { spacing: 12px; }
+.market-ticker-up { color: #4cd471; }
+.market-ticker-down { color: #ff6b61; }
+.market-ticker-flat { color: #b0b0b5; }
+/* The theme's .applet-label always wins over this file, so the panel labels do not use that class. */
+.market-ticker-label { font-weight: bold; }
+.market-ticker-label.market-ticker-up { color: #8fe3a6; }
+.market-ticker-label.market-ticker-down { color: #ff9d96; }
+.market-ticker-list { padding: 0 4px; }
+.market-ticker-group { font-size: 0.85em; font-weight: bold; color: #8e8e93; padding: 8px 18px 2px 18px; }
+.market-ticker-row { padding: 5px 14px; border-radius: 8px; }
+.market-ticker-columns { spacing: 14px; }
+.market-ticker-symbol { font-weight: bold; }
+.market-ticker-name { font-size: 0.85em; color: #8e8e93; }
+.market-ticker-price { font-weight: bold; text-align: right; }
+.market-ticker-change { font-size: 0.9em; text-align: right; }
+.market-ticker-detail { padding: 4px 14px 10px 14px; spacing: 6px; }
+.market-ticker-ranges { spacing: 6px; }
+.market-ticker-range { padding: 3px 12px; border-radius: 6px; color: #b0b0b5; }
+.market-ticker-range:hover { background-color: rgba(255, 255, 255, 0.08); }
+.market-ticker-range:checked { background-color: rgba(255, 255, 255, 0.18); color: #ffffff; }
+.market-ticker-footer { font-size: 0.85em; color: #8e8e93; padding: 8px 18px 0 18px; }

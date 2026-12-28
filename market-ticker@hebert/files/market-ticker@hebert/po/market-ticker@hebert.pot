@@ -1,0 +1,110 @@
+# Translations of market-ticker@hebert
+# This file is distributed under the GPL-3.0 license.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: market-ticker@hebert 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 19:25-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: applet.js:133
+msgid "no data"
+msgstr ""
+
+#: applet.js:169
+msgid "Loading…"
+msgstr ""
+
+#: applet.js:189
+#, javascript-format
+msgid "%s   Low %s   High %s"
+msgstr ""
+
+#: applet.js:191
+msgid "Chart not available"
+msgstr ""
+
+#: applet.js:219
+msgid "Refresh now"
+msgstr ""
+
+#. settings-schema.json->assets->columns->title
+#: applet.js:222
+msgid "Show on panel"
+msgstr ""
+
+#: applet.js:296
+msgid "Quotes"
+msgstr ""
+
+#: applet.js:368
+#, javascript-format
+msgid "Updated %s"
+msgstr ""
+
+#: applet.js:368
+msgid "Waiting for quotes"
+msgstr ""
+
+#: applet.js:369
+msgid "dimmed quotes are outdated"
+msgstr ""
+
+#: applet.js:376
+#, javascript-format
+msgid "%s: %s (%s) at %s"
+msgstr ""
+
+#: applet.js:377
+#, javascript-format
+msgid "%s: no data"
+msgstr ""
+
+#. metadata.json->name
+#: applet.js:379
+msgid "Market Ticker"
+msgstr ""
+
+#. metadata.json->description
+msgid "Quotes on the panel, with a watch list and charts in a drop-down menu"
+msgstr ""
+
+#. settings-schema.json->assets->description
+msgid "Assets, with the symbols used by finance.yahoo.com"
+msgstr ""
+
+#. settings-schema.json->assets->columns->title
+msgid "Group"
+msgstr ""
+
+#. settings-schema.json->assets->columns->title
+msgid "Symbol"
+msgstr ""
+
+#. settings-schema.json->assets->columns->title
+msgid "Label"
+msgstr ""
+
+#. settings-schema.json->assets->columns->title
+msgid "Name"
+msgstr ""
+
+#. settings-schema.json->panel-interval->description
+msgid "Refresh the panel quotes every"
+msgstr ""
+
+#. settings-schema.json->panel-interval->units
+#. settings-schema.json->menu-interval->units
+msgid "minutes"
+msgstr ""
+
+#. settings-schema.json->menu-interval->description
+msgid "Refresh the other quotes every"
+msgstr ""

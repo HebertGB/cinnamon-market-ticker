@@ -1,0 +1,7 @@
+{
+    "uuid": "market-ticker@hebert",
+    "name": "Market Ticker",
+    "description": "Quotes on the panel, with a watch list and charts in a drop-down menu",
+    "version": "1.0.0",
+    "max-instances": 1
+}

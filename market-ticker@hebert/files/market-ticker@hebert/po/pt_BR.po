@@ -1,0 +1,112 @@
+# Translations of market-ticker@hebert
+# This file is distributed under the GPL-3.0 license.
+msgid ""
+msgstr ""
+"Project-Id-Version: market-ticker@hebert 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 19:25-0300\n"
+"PO-Revision-Date: 2026-12-28 19:30-0300\n"
+"Last-Translator: Hebert G. Barbosa <hebertgb.tem@gmail.com>\n"
+"Language-Team: Brazilian Portuguese\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: applet.js:133
+msgid "no data"
+msgstr "sem dados"
+
+#: applet.js:169
+msgid "Loading…"
+msgstr "Carregando…"
+
+#: applet.js:189
+#, javascript-format
+msgid "%s   Low %s   High %s"
+msgstr "%s   Mín. %s   Máx. %s"
+
+#: applet.js:191
+msgid "Chart not available"
+msgstr "Gráfico indisponível"
+
+#: applet.js:219
+msgid "Refresh now"
+msgstr "Atualizar agora"
+
+#. settings-schema.json->assets->columns->title
+#: applet.js:222
+msgid "Show on panel"
+msgstr "Mostrar no painel"
+
+#: applet.js:296
+msgid "Quotes"
+msgstr "Cotações"
+
+#: applet.js:368
+#, javascript-format
+msgid "Updated %s"
+msgstr "Atualizado às %s"
+
+#: applet.js:368
+msgid "Waiting for quotes"
+msgstr "Aguardando cotações"
+
+#: applet.js:369
+msgid "dimmed quotes are outdated"
+msgstr "cotações esmaecidas estão desatualizadas"
+
+#: applet.js:376
+#, javascript-format
+msgid "%s: %s (%s) at %s"
+msgstr "%s: %s (%s) às %s"
+
+#: applet.js:377
+#, javascript-format
+msgid "%s: no data"
+msgstr "%s: sem dados"
+
+#. metadata.json->name
+#: applet.js:379
+msgid "Market Ticker"
+msgstr "Cotações de Mercado"
+
+#. metadata.json->description
+msgid "Quotes on the panel, with a watch list and charts in a drop-down menu"
+msgstr ""
+"Cotações no painel, com lista de acompanhamento e gráficos em um menu "
+"suspenso"
+
+#. settings-schema.json->assets->description
+msgid "Assets, with the symbols used by finance.yahoo.com"
+msgstr "Ativos, com os símbolos usados em finance.yahoo.com"
+
+#. settings-schema.json->assets->columns->title
+msgid "Group"
+msgstr "Grupo"
+
+#. settings-schema.json->assets->columns->title
+msgid "Symbol"
+msgstr "Símbolo"
+
+#. settings-schema.json->assets->columns->title
+msgid "Label"
+msgstr "Rótulo"
+
+#. settings-schema.json->assets->columns->title
+msgid "Name"
+msgstr "Nome"
+
+#. settings-schema.json->panel-interval->description
+msgid "Refresh the panel quotes every"
+msgstr "Atualizar as cotações do painel a cada"
+
+#. settings-schema.json->panel-interval->units
+#. settings-schema.json->menu-interval->units
+msgid "minutes"
+msgstr "minutos"
+
+#. settings-schema.json->menu-interval->description
+msgid "Refresh the other quotes every"
+msgstr "Atualizar as demais cotações a cada"

@@ -1,0 +1,121 @@
+{
+    "assets": {
+        "type": "list",
+        "description": "Assets, with the symbols used by finance.yahoo.com",
+        "columns": [
+            {
+                "id": "group",
+                "title": "Group",
+                "type": "string",
+                "default": ""
+            },
+            {
+                "id": "symbol",
+                "title": "Symbol",
+                "type": "string",
+                "default": ""
+            },
+            {
+                "id": "label",
+                "title": "Label",
+                "type": "string",
+                "default": ""
+            },
+            {
+                "id": "name",
+                "title": "Name",
+                "type": "string",
+                "default": ""
+            },
+            {
+                "id": "panel",
+                "title": "Show on panel",
+                "type": "boolean",
+                "default": false
+            }
+        ],
+        "default": [
+            {
+                "group": "Currencies",
+                "symbol": "EURUSD=X",
+                "label": "EUR",
+                "name": "Euro",
+                "panel": true
+            },
+            {
+                "group": "Currencies",
+                "symbol": "GBPUSD=X",
+                "label": "GBP",
+                "name": "British pound",
+                "panel": false
+            },
+            {
+                "group": "Crypto",
+                "symbol": "BTC-USD",
+                "label": "BTC",
+                "name": "Bitcoin",
+                "panel": true
+            },
+            {
+                "group": "Crypto",
+                "symbol": "ETH-USD",
+                "label": "ETH",
+                "name": "Ethereum",
+                "panel": false
+            },
+            {
+                "group": "Stocks",
+                "symbol": "AAPL",
+                "label": "AAPL",
+                "name": "Apple",
+                "panel": false
+            },
+            {
+                "group": "Stocks",
+                "symbol": "MSFT",
+                "label": "MSFT",
+                "name": "Microsoft",
+                "panel": false
+            },
+            {
+                "group": "Stocks",
+                "symbol": "NVDA",
+                "label": "NVDA",
+                "name": "NVIDIA",
+                "panel": false
+            },
+            {
+                "group": "ETFs",
+                "symbol": "SPY",
+                "label": "SPY",
+                "name": "S&P 500",
+                "panel": false
+            },
+            {
+                "group": "ETFs",
+                "symbol": "QQQ",
+                "label": "QQQ",
+                "name": "Nasdaq 100",
+                "panel": false
+            }
+        ]
+    },
+    "panel-interval": {
+        "type": "spinbutton",
+        "description": "Refresh the panel quotes every",
+        "units": "minutes",
+        "min": 1,
+        "max": 60,
+        "step": 1,
+        "default": 1
+    },
+    "menu-interval": {
+        "type": "spinbutton",
+        "description": "Refresh the other quotes every",
+        "units": "minutes",
+        "min": 1,
+        "max": 120,
+        "step": 1,
+        "default": 5
+    }
+}
